@@ -1,3 +1,4 @@
+
 {
   "name": "AFK Bot",
   "bot-account": {
@@ -31,7 +32,7 @@
       "repeat": true,
       "repeat-delay": 1000,
       "messages": [
-        "I'm a regular player",
+        "I'm a regular player"
       ]
     },
     "chat-log": true,
